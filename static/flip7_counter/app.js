@@ -345,7 +345,7 @@ if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) {
 }
 
 if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("./sw.js").catch((error) => {
+  navigator.serviceWorker.register("./sw.js?v=7").catch((error) => {
     console.warn("オフライン用ファイルを準備できませんでした。", error);
   });
 }
