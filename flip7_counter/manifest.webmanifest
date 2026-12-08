@@ -1,0 +1,16 @@
+{
+  "name": "Flip 7 スコアカウンター",
+  "short_name": "Flip 7",
+  "description": "Flip 7の3〜8人用の得点カウンター",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7efe0",
+  "theme_color": "#f7efe0",
+  "icons": [
+    { "src": "./assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
